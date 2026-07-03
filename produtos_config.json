@@ -1,0 +1,29 @@
+{
+    "nome_projeto": "Inteligent Vision Retail",
+    "classes": [
+        "coca_cola",
+        "pepsi",
+        "fanta",
+        "agua"
+    ],
+    "nomes_exibicao": {
+        "coca_cola": "Coca-Cola",
+        "pepsi": "Pepsi",
+        "fanta": "Fanta",
+        "agua": "Água"
+    },
+    "estoque_minimo": {
+        "coca_cola": 5,
+        "pepsi": 5,
+        "fanta": 3,
+        "agua": 3
+    },
+    "estoque_ideal": {
+        "coca_cola": 20,
+        "pepsi": 20,
+        "fanta": 15,
+        "agua": 15
+    },
+    "confianca_minima": 0.35,
+    "modelo_padrao": "runs/detect/inteligent_vision_retail/weights/best.pt"
+}
